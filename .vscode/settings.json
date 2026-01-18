@@ -1,0 +1,18 @@
+{
+    "files.associations": {
+        "*.ino": "cpp"
+    },
+    "C_Cpp.errorSquiggles": "Disabled",
+    "C_Cpp.intelliSenseEngine": "disabled",
+    "clangd.enabled": false,
+    "files.exclude": {
+        "**/.pio": true
+    },
+    "[cpp]": {
+        "editor.defaultFormatter": null
+    },
+    "C_Cpp.default.compilerPath": "",
+    "C_Cpp.default.browse": {
+        "limitSymbolsToIncludedHeaders": false
+    }
+}
